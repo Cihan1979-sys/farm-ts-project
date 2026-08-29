@@ -1,0 +1,212 @@
+{
+  "colors": {
+    "surfaces": [
+      {
+        "name": "page",
+        "kind": "solid",
+        "bg": "#0B0F17",
+        "on_bg": "#F1F5F9",
+        "on_bg_muted": "#94A3B8",
+        "roles": {
+          "border": "#1E293B",
+          "border_subtle": "#172033",
+          "link": "#38BDF8",
+          "error": "#F87171",
+          "success": "#34D399",
+          "warning": "#FBBF24"
+        }
+      },
+      {
+        "name": "panel",
+        "kind": "solid",
+        "bg": "#111827",
+        "on_bg": "#F9FAFB",
+        "on_bg_muted": "#9CA3AF",
+        "roles": {
+          "border": "#1F2937",
+          "border_highlight": "#374151",
+          "hover_bg": "#1F2937"
+        }
+      },
+      {
+        "name": "card_elevated",
+        "kind": "solid",
+        "bg": "#151F30",
+        "on_bg": "#FFFFFF",
+        "on_bg_muted": "#94A3B8",
+        "roles": {
+          "border": "#22324D",
+          "accent_glow": "#0284C7"
+        }
+      },
+      {
+        "name": "header_nav",
+        "kind": "glass",
+        "contrast_against": "#0D131F",
+        "guarantee": "backdrop-blur-xl bg-[#0B0F17]/85 border-b border-[#1E293B]",
+        "on_bg": "#F8FAFC",
+        "on_bg_muted": "#94A3B8",
+        "roles": {
+          "nav_active": "#38BDF8",
+          "nav_active_bg": "#0C4A6E"
+        }
+      },
+      {
+        "name": "signal_buy_badge",
+        "kind": "solid",
+        "bg": "#064E3B",
+        "on_bg": "#A7F3D0",
+        "on_bg_muted": "#6EE7B7"
+      },
+      {
+        "name": "signal_sell_badge",
+        "kind": "solid",
+        "bg": "#7F1D1D",
+        "on_bg": "#FECACA",
+        "on_bg_muted": "#FCA5A5"
+      },
+      {
+        "name": "signal_hold_badge",
+        "kind": "solid",
+        "bg": "#78350F",
+        "on_bg": "#FDE68A",
+        "on_bg_muted": "#FCD34D"
+      },
+      {
+        "name": "ai_reasoning_box",
+        "kind": "solid",
+        "bg": "#0D2038",
+        "on_bg": "#E0F2FE",
+        "on_bg_muted": "#7DD3FC",
+        "roles": {
+          "border": "#0284C7",
+          "quote_icon": "#38BDF8"
+        }
+      },
+      {
+        "name": "light_page",
+        "kind": "solid",
+        "bg": "#F8FAFC",
+        "on_bg": "#0F172A",
+        "on_bg_muted": "#64748B",
+        "roles": {
+          "border": "#E2E8F0",
+          "card_bg": "#FFFFFF"
+        }
+      }
+    ],
+    "accent": "#0284C7",
+    "on_accent": "#FFFFFF",
+    "signals": {
+      "buy": "#10B981",
+      "sell": "#EF4444",
+      "hold": "#F59E0B",
+      "buy_strong": "#059669",
+      "sell_strong": "#DC2626"
+    },
+    "asset_types": {
+      "stock": "#6366F1",
+      "etf": "#0EA5E9",
+      "crypto": "#F59E0B"
+    }
+  },
+  "typography": {
+    "font_families": {
+      "heading": "Outfit Variable, sans-serif",
+      "body": "IBM Plex Sans, -apple-system, sans-serif",
+      "mono": "IBM Plex Mono, monospace"
+    },
+    "font_imports": [
+      "@import \"@fontsource-variable/outfit\";",
+      "@import \"@fontsource/ibm-plex-sans\";",
+      "@import \"@fontsource/ibm-plex-mono\";"
+    ],
+    "scale_px": {
+      "display": 52,
+      "h1": 40,
+      "h2": 30,
+      "h3": 22,
+      "body": 16,
+      "caption": 14
+    },
+    "rules": {
+      "headings": "font-heading tracking-tight font-semibold text-slate-100",
+      "stats_numbers": "font-mono font-medium tracking-tight",
+      "body": "font-sans leading-relaxed text-slate-300",
+      "badge_labels": "font-sans uppercase text-xs tracking-wider font-bold",
+      "metric_labels": "text-xs uppercase tracking-wider text-slate-400 font-semibold"
+    }
+  },
+  "entry_surfaces": {
+    "/": "Institutional terminal dashboard — high density market overview top, tabbed multi-asset matrix with BUY/HOLD/SELL algorithmic signals & AI score left, interactive quick watchlist & AI market pulse right",
+    "/asset/:id": "Granular asset intelligence screen — price & technical header, 90-day Recharts area/candlestick timeline with SMA50/200 & RSI toggles, AI reasoning narrative panel, and quantitative risk breakdown"
+  },
+  "layouts": {
+    "structure": "Terminal Command Center layout. Fixed top glass bar with search, multi-language switcher (DE/EN), live market status indicator, and theme toggle. Main content grid with flexible multi-pane layout.",
+    "dashboard_grid": "grid grid-cols-1 lg:grid-cols-12 gap-6 p-4 sm:p-6 lg:p-8 max-w-7xl mx-auto",
+    "detail_page_grid": "grid grid-cols-1 lg:grid-cols-12 gap-6 p-4 sm:p-6 lg:p-8 max-w-7xl mx-auto",
+    "bento_ratios": {
+      "market_summary_bar": "col-span-12 grid grid-cols-2 md:grid-cols-4 gap-4",
+      "main_table_panel": "col-span-12 lg:col-span-8 space-y-6",
+      "side_intelligence_panel": "col-span-12 lg:col-span-4 space-y-6",
+      "chart_area": "col-span-12 lg:col-span-8",
+      "technical_gauges": "col-span-12 lg:col-span-4"
+    }
+  },
+  "visual_enhancers": {
+    "card_style": "rounded-xl border border-slate-800/80 bg-slate-900/90 backdrop-blur-md shadow-xl transition-all duration-200 hover:border-slate-700",
+    "signal_glows": {
+      "buy": "shadow-[0_0_15px_rgba(16,185,129,0.25)] border-emerald-500/40",
+      "sell": "shadow-[0_0_15px_rgba(239,68,68,0.25)] border-rose-500/40",
+      "hold": "shadow-[0_0_15px_rgba(245,158,11,0.25)] border-amber-500/40"
+    },
+    "score_pill": "inline-flex items-center justify-center font-mono font-bold px-2.5 py-1 rounded-md text-xs border",
+    "terminal_badge": "px-2 py-0.5 rounded text-[11px] font-mono tracking-tight font-semibold border"
+  },
+  "motion": {
+    "transitions": "transition-colors duration-150 ease-out, transition-transform duration-150 ease-out, transition-opacity duration-200 ease-out",
+    "hover_lift": "hover:-translate-y-0.5",
+    "table_row_hover": "hover:bg-slate-800/50 cursor-pointer transition-colors duration-150",
+    "chart_animation_duration": 600,
+    "reduced_motion": "motion-reduce:transform-none motion-reduce:transition-none"
+  },
+  "accessibility": {
+    "wcag_compliance": "WCAG AA with >= 4.5:1 text contrast for all body/stats and >= 3:1 for large graphical indicators",
+    "color_blind_support": "Never rely solely on red/green colors for signals. Always pair with clear textual tokens (BUY / KAUFEN, HOLD / HALTEN, SELL / VERKAUFEN) and distinctive icon indicators (ArrowUpRight, Minus, ArrowDownRight)",
+    "focus_states": "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sky-400 focus-visible:ring-offset-2 focus-visible:ring-offset-slate-900",
+    "test_id_convention": "All interactive and critical data elements MUST include kebab-case data-testid attributes (e.g. data-testid='asset-row-AAPL', data-testid='filter-type-crypto', data-testid='ai-analyze-btn', data-testid='watchlist-toggle-btn')"
+  },
+  "image_urls": [
+    {
+      "category": "hero_background_texture",
+      "description": "Abstract financial candlestick chart on dark background for hero accent and empty states",
+      "url": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1ODF8MHwxfHNlYXJjaHwxfHxmaW5hbmNpYWwlMjBzdG9jayUyMHRyYWRpbmclMjBjcnlwdG8lMjBtYXJrZXQlMjBhbmFseXRpY3N8ZW58MHx8fHwxNzg4MDQwMzM3fDA&ixlib=rb-4.1.0&q=85"
+    },
+    {
+      "category": "market_pulse_card",
+      "description": "Cryptocurrency and market telemetry screen texture for deep intelligence banner",
+      "url": "https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1ODF8MHwxfHNlYXJjaHwyfHxmaW5hbmNpYWwlMjBzdG9jayUyMHRyYWRpbmclMjBjcnlwdG8lMjBtYXJrZXQlMjBhbmFseXRpY3N8ZW58MHx8fHwxNzg4MDQwMzM3fDA&ixlib=rb-4.1.0&q=85"
+    }
+  ],
+  "components_structure": {
+    "header": "@/components/Header.tsx — App title, live tickers marquee, search bar, language toggle (DE/EN), theme toggle, Watchlist shortcut",
+    "asset_filter": "@/components/AssetFilterTabs.tsx — Filter tabs (Alle / All, Aktien / Stocks, ETFs, Krypto / Crypto) with counts and fast search input",
+    "asset_table": "@/components/AssetTable.tsx — Responsive table displaying Symbol, Name, Asset Class Badge, Live Price, 24h Change %, AI Score (0-100), Signal Badge (BUY/HOLD/SELL), Watchlist star, Action button to Detail view",
+    "watchlist_panel": "@/components/WatchlistDrawer.tsx or @/components/WatchlistSidebar.tsx — Quick list of starred assets with live P&L and fast signal badges",
+    "market_summary_metrics": "@/components/MarketSummaryCards.tsx — 4 KPI cards: Top Buy Signal, Fear & Greed Index, Market Sentiment, Highest AI Score Asset",
+    "chart_viewer": "@/components/AssetChart.tsx — 90-day interactive Recharts Area/Candle/Line chart with SMA 50, SMA 200 overlays and RSI indicator subchart",
+    "technical_indicators": "@/components/TechnicalMetrics.tsx — Gauges & cards for RSI, MACD, SMA50 vs SMA200 (Golden/Death Cross), Volatility, Momentum",
+    "ai_analysis_card": "@/components/AiReasoningCard.tsx — Structured AI reasoning explaining WHY the asset is classified as BUY/HOLD/SELL, key catalysts, risks, and confidence score with regenerate/on-demand analyze button",
+    "signal_badge": "@/components/SignalBadge.tsx — Reusable BUY / HOLD / SELL badge with color-blind icon and score strength"
+  },
+  "instructions_to_main_agent": [
+    "Template is farm-ts (FastAPI backend on port 8001, Vite + React 19 frontend on port 3000). Use the typed api helper in frontend/src/lib/api.ts.",
+    "Theme: High-contrast Dark mode terminal default with .dark class on html. Support Light mode seamlessly via theme toggle.",
+    "Font configuration in frontend/src/index.css: import '@fontsource-variable/outfit', '@fontsource/ibm-plex-sans', '@fontsource/ibm-plex-mono'. Set --font-heading: 'Outfit Variable', sans-serif and --font-sans: 'IBM Plex Sans', sans-serif, --font-mono: 'IBM Plex Mono', monospace.",
+    "Multi-Language Support (DE / EN): Include a sleek language switcher toggle in the navbar. Provide German as default/primary with complete English support for financial terms and AI summaries.",
+    "Data Sourcing & Backend: Provide robust real/simulated hybrid financial endpoints with realistic live pricing (Crypto like BTC/ETH/SOL, Equities like AAPL/NVDA/TSLA/SAP/ASML, ETFs like S&P 500 / MSCI World / Nasdaq 100), technical indicators (RSI, SMA50, SMA200, Momentum), algorithmic scores (1-100), and AI rationales.",
+    "On-Demand AI Analysis: Include a prominent 'KI-Analyse generieren / Generate AI Analysis' button on the detail page with streaming or instant structured explanation and key bullish/bearish catalysts.",
+    "Watchlist Persistence: Store user watchlist in localStorage or backend with immediate reactive UI updates across table and detail views.",
+    "Ensure every interactive button, input, tab, and card has explicit data-testid attributes for automated testing."
+  ]
+}
